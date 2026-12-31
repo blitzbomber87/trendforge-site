@@ -16,6 +16,7 @@ form{display:flex;gap:10px;align-items:end;flex-wrap:wrap}label{display:grid;gap
 .metrics small{font-size:13px;font-weight:600;color:#536a88}strong{display:block;font-size:30px;margin-top:8px;font-variant-numeric:tabular-nums}
 .lead{background:#174a91;color:#fff}.metrics .lead small{color:#d3e8ff}.hint{font-size:13px;margin:8px 0}
 #bars{height:200px;display:flex;gap:4px;align-items:flex-end;border-bottom:1px solid #d8e3f3}
+#bars.dense{gap:1px}
 #bars button{flex:1;min-width:0;min-height:2px;padding:0;border:0;border-radius:5px 5px 0 0;background:#3b82d6}
 #bars button:hover,#bars button:focus-visible{background:#db823f}#bars button.unknown{background:transparent}
 .wide{overflow:auto;max-height:560px}table{width:100%;min-width:900px;border-collapse:collapse}
@@ -23,5 +24,25 @@ th,td{padding:10px 8px;border-bottom:1px solid #e9eff8;text-align:right;white-sp
 th{position:sticky;top:0;background:#fff;font-size:13px;color:#536a88}
 th:nth-child(-n+2),td:nth-child(-n+2){text-align:left;white-space:normal}td:first-child{min-width:260px}
 a{color:#1a58b0}ul{list-style:none;padding:0;margin:0}li{margin:6px 0}li button{width:100%;text-align:left}
+.yt img{display:block;max-width:100%;height:auto}
 footer{font-size:13px;color:#536a88;line-height:1.8}[hidden]{display:none!important}
 @media(max-width:700px){.metrics{grid-template-columns:1fr 1fr;gap:9px}h1{font-size:28px}.card{padding:14px}#bars{gap:1px}form button{flex:1}}
+
+.filters{flex:1 0 100%;min-width:0;border-top:1px solid #e9eff8;padding-top:12px}
+.filters summary{cursor:pointer;font-weight:600;color:#174a91}
+.filter-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));gap:12px;margin-top:12px;align-items:end}
+.filter-fields label{min-width:0}
+.filter-fields input,.filter-fields select{width:100%}
+.query-summary{margin:0 0 16px}
+.query-summary p{overflow-wrap:anywhere;flex:1 1 230px}
+.channel-table table{min-width:700px}
+.channel-table td:first-child{min-width:170px}
+.channel-table td:nth-child(2){overflow-wrap:anywhere;min-width:150px}
+
+/* Official attribution on a solid white background, with nearby policy links. */
+.audit-links{padding:8px 20px;gap:8px 20px}
+.audit-links .yt{flex:0 1 290px;max-width:100%}
+.audit-links .hint{margin:0 0 6px}
+.policy ul{list-style:disc;padding-left:22px}
+.policy li{line-height:1.5}
+.policy h2{margin-top:20px}
