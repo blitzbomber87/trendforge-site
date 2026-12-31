@@ -7,30 +7,52 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><nav><a href="index.html" style="color:inherit;text-decoration:none"><b>TrendForge<i> AI</i></b></a></nav></header>
+<header><nav><b>TrendForge<i> AI</i></b></nav></header>
 <main>
-<article class="card">
+<article class="card policy">
 <h1>Privacy policy</h1>
-<p>Last updated December 26, 2026.</p>
-<p>TrendForge AI is a research tool run by Elias Ruiz on your own computer. It uses
-YouTube API Services. The <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a> also applies.</p>
+<p>Last updated December 30, 2026.</p>
+<p>TrendForge AI is a local research tool using YouTube API Services. The
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a> also applies to the service.</p>
 <h2>What is collected and stored</h2>
 <ul>
-<li>The topics you search for.</li>
-<li>Public YouTube data returned for them: video and channel IDs, titles, channel names, publish dates, lengths and public counts.</li>
-<li>A daily count of API requests.</li>
-<li>Your YouTube API key, only if you save it in a <code>.env</code> file.</li>
-<li>One setting in your browser's local storage recording that you agreed to this policy and the terms.</li>
+<li>Search topics and any selected date, duration, category, channel, result count and order filters.</li>
+<li>Public YouTube video and channel data: IDs, titles, channel names, publication or channel creation dates,
+video durations, category IDs and public statistics (views, likes, comments and subscriber counts where returned).
+Reports also record source and collection timestamps, returned-result counts and data-quality information.</li>
+<li>Local daily API request counters for quota accounting, including attempted calls.</li>
+<li>The API key that you configure in your local environment or optional <code>.env</code> file.
+The key is not included in research reports or sent to the browser.</li>
+<li>A temporary dashboard request token and a browser local-storage setting indicating acceptance of the current
+privacy policy and terms. Clear the dashboard's browser site data to remove the acceptance setting.</li>
 </ul>
-<p>There are no accounts or sign-ins, and no access to your private YouTube or Google data. There are no cookies, ads or tracking.</p>
+<p>The research client does not use OAuth, access private YouTube or Google account data, collect viewer profiles,
+or use accounts, advertising, third-party analytics or tracking cookies.</p>
 <h2>How it is used and shared</h2>
-<p>The data is used only to show you research results. It stays on your computer and is not sent to the developer or sold.
-Your search topic and API key are sent to Google to get results. Opening a video link takes you to YouTube.
-TrendForge does not let other parties serve content in the app.</p>
+<p>Research reports and quota counters are stored in a local SQLite database. The API key, search topics,
+filters and relevant IDs are sent to Google over HTTPS to retrieve public results. Research data is not
+uploaded to TrendForge's developer, sold, or sent to an AI generation service. Links to videos or channels
+open YouTube, where Google's policies apply. The local client does not embed third-party content or advertisements.</p>
+<p>The public information website is a separate static GitHub Pages site. It does not offer live searches,
+receive local reports or keys, or include app analytics. GitHub may process ordinary website requests under
+its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
 <h2>Retention and deletion</h2>
-<p>Saved reports expire 30 days after collection and are removed the next time TrendForge reads its saved reports.
-To remove them now, use <b>Delete all</b> on the dashboard. Deleting the <code>data</code> folder also removes request counts,
-and deleting <code>.env</code> removes your key. Files you download are yours to delete.</p>
+<p>Research reports expire 30 days after their oldest collection or generation timestamp. The database
+purges expired reports on startup, on report access and approximately once per minute while the research
+dashboard runs. Expired live reports may not be reopened or exported from an open dashboard.
+When the dashboard is closed, run <code>trendforge-research --purge</code> regularly or configure and
+verify the optional daily/logon Windows retention task. Cleanup cannot run while the computer is off.</p>
+<p>To remove all stored research reports now, use <b>Delete all</b> on the research dashboard and confirm.
+This does not reset quota counters or delete production projects. Manually delete downloaded research
+reports and any copies by their original 30-day deadline. Do not delete the entire data folder to remove
+research reports; it can also contain independent production projects. Remove the API key from your
+local environment or <code>.env</code> file if no longer needed.</p>
+<h2>Separate Production Studio</h2>
+<p>The offline studio is independent of the research client. It stores manually authored briefs, drafts,
+project and asset metadata, editorial notes and cost records locally. It does not consume YouTube API reports,
+send input to external generation services or publish videos. Its project records have separate deletion
+controls; delete unwanted projects in the studio and manage any exported copies yourself. Do not paste
+YouTube API data into studio briefs or project records.</p>
 <h2>Contact</h2>
 <p><a href="mailto:elias.efly000@gmail.com">elias.efly000@gmail.com</a></p>
 <p><a href="index.html">Back to home</a></p>
